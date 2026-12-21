@@ -182,7 +182,7 @@ public class NextUpgradePlugin extends Plugin
 		final long plat = bankCounts.getOrDefault(ItemID.PLATINUM_TOKEN, 0) * 1000L;
 		liquidGp = coins + plat;
 
-		final int naturePrice = Math.max(80, itemManager.getItemPrice(ItemID.NATURE_RUNE));
+		final long naturePrice = Math.max(80L, itemManager.getItemPrice(ItemID.NATURE_RUNE));
 		final int minHa = config.minHaValue();
 		final int minProfit = config.minAlchProfit();
 
@@ -201,11 +201,11 @@ public class NextUpgradePlugin extends Plugin
 			{
 				continue;
 			}
-			final int ge = itemManager.getItemPrice(itemId);
-			final int netAlchDiff = (ha - naturePrice) - ge;
+			final long ge = itemManager.getItemPrice(itemId);
+			final long netAlchDiff = (ha - naturePrice) - ge;
 			if (ge > 0 && netAlchDiff >= minProfit)
 			{
-				alchCandidates.add(new AlchCandidate(comp.getName(), qty, ha, (long) netAlchDiff * qty));
+				alchCandidates.add(new AlchCandidate(comp.getName(), qty, ha, netAlchDiff * qty));
 			}
 		}
 

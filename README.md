@@ -11,3 +11,4 @@ Read-only Old School RuneScape progression and bank analyzer plugin for RuneLite
 ## Privacy & Compliance
 - 100% read-only local RuneLite API (`ItemManager`, `ItemContainerChanged`).
 - Makes **zero** automatic background network calls. External browser navigation only occurs when you manually click **Open Roadmap on Web**.
+- Independent community project. Not affiliated with or endorsed by Jagex Ltd. Old School RuneScape is a registered trademark of Jagex Ltd.
